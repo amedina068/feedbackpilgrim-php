@@ -31,13 +31,11 @@ The package is not on Packagist. Install it from GitHub.
 }
 ```
 
-2. Require the `main` branch:
+2. Require the package. Composer gets the newest release tag:
 
 ```bash
-composer require feedbackpilgrim/feedbackpilgrim-php:dev-main guzzlehttp/guzzle
+composer require feedbackpilgrim/feedbackpilgrim-php guzzlehttp/guzzle
 ```
-
-The package has no tag yet, so the `:dev-main` constraint is necessary.
 
 ## Quick start
 
